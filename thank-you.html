@@ -49,13 +49,5 @@ footer{padding:24px;text-align:center;color:#697361;font-size:13px}
 </section>
 </main>
 <footer>© 2026 2D Creation. All Rights Reserved.</footer>
-<script>/* Chat opens only when clicked: turn off BotPenguin's own auto-open before its settings are read. */
-(function(){var d;try{Object.defineProperty(window,"BotPenguinData",{configurable:true,get:function(){return d;},set:function(v){d=v;var t=v&&v.configuration&&v.configuration.triggerSettings;if(t){t.disableAutoTriggerOnDesktop=true;t.disableAutoTriggerOnMobile=true;t.openWhenUserClose="never";}}});}catch(e){}})();
-/* While the cookie choices show, keep the chat button above them. */
-(function(){var seen=null,root=document.documentElement;
-function place(){var b=document.querySelector(".ac-banner"),up=20;if(b&&!b.hidden){up=Math.round(window.innerHeight-b.getBoundingClientRect().top)+10;}root.style.setProperty("--chat-up",up+"px");
-if(b&&b!==seen){seen=b;new MutationObserver(place).observe(b,{attributes:true});wait.disconnect();}}
-var wait=new MutationObserver(place);wait.observe(document.body,{childList:true});window.addEventListener("resize",place);window.addEventListener("load",place);place();})();</script>
-<style>#botpenguin-launcher-12{bottom:var(--chat-up,20px)!important}</style>
-<script id="messenger-widget-b" src="https://cdn.botpenguin.com/website-bot.js" defer>6adc897adf9f080bb5e92845,6adc4ab34f6b4addca66eb90</script></body>
+</body>
 </html>
