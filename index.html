@@ -1017,6 +1017,6 @@
 function place(){var b=document.querySelector(".ac-banner"),up=20;if(b&&!b.hidden){up=Math.round(window.innerHeight-b.getBoundingClientRect().top)+10;}root.style.setProperty("--chat-up",up+"px");
 if(b&&b!==seen){seen=b;new MutationObserver(place).observe(b,{attributes:true});wait.disconnect();}}
 var wait=new MutationObserver(place);wait.observe(document.body,{childList:true});window.addEventListener("resize",place);window.addEventListener("load",place);place();})();</script>
-<style>#botpenguin-launcher-12{bottom:var(--chat-up,20px)!important}</style>
+<style>#botpenguin-launcher-12{bottom:var(--chat-up,20px)!important}@media (max-width:480px){#botpenguin-launcher-12{top:8px!important;right:80px!important;bottom:auto!important}}</style>
 <script id="messenger-widget-b" src="https://cdn.botpenguin.com/website-bot.js" defer>6adc897adf9f080bb5e92845,6adc4ab34f6b4addca66eb90</script></body>
 </html>
