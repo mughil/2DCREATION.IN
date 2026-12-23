@@ -66,7 +66,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="./homepage.v1.css">
+<link rel="stylesheet" href="./homepage.v1.css?v=2">
 <noscript><style>
 .cert-marquee .l-oeko{background-image:var(--lg-oeko)}.cert-marquee .l-wrap{background-image:var(--lg-wrap)}.cert-marquee .l-bci{background-image:var(--lg-bci)}.cert-marquee .l-bsci{background-image:var(--lg-bsci)}.cert-marquee .l-smeta{background-image:var(--lg-smeta)}.cert-marquee .l-grs{background-image:var(--lg-grs)}
 </style></noscript>
@@ -400,7 +400,7 @@
         </label>
         <button class="btn submit" type="submit">Send quote request <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
         <p class="fstatus" id="fstatus" role="status" aria-live="polite"></p>
-        <p style="margin-top:14px;font-size:14px;line-height:1.6">If online submission shows a server error, email your enquiry directly. Attach your tech pack or reference file in your email.</p>
+        <p style="margin-top:14px;font-size:14px;line-height:1.6;color:#56604d">If online submission shows a server error, email your enquiry directly. Attach your tech pack or reference file in your email.</p>
         <a class="btn btn-light" id="quote-email-fallback" href="mailto:karthick@2dcreation.in?subject=Apparel%20Sourcing%20Enquiry" style="margin-top:12px">Email enquiry instead</a>
       </form>
     </div>
@@ -413,7 +413,7 @@
     <h2>2D Creation</h2>
     <p class="tag">Global Apparel Sourcing Partner</p>
     <div class="socials" role="group" aria-label="Contact links">
-      <a href="https://wa.me/919791881884" target="_blank" rel="noopener noreferrer" aria-label="Message 2D Creation on WhatsApp"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg></a>
+      <a href="https://wa.me/919791881884?text=Hi%2C%20I%20found%20you%20on%202dcreation.in.%20I%20need%20a%20quote%20for%20" target="_blank" rel="noopener noreferrer" aria-label="Message 2D Creation on WhatsApp"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg></a>
       <a href="https://www.linkedin.com/company/143897420/" target="_blank" rel="noopener noreferrer" aria-label="2D Creation on LinkedIn"><span class="in" aria-hidden="true">in</span></a>
       <a href="mailto:karthick@2dcreation.in?subject=Apparel%20Sourcing%20Enquiry" aria-label="Email 2D Creation"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg></a>
     </div>
@@ -1015,6 +1015,12 @@
 </script>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920" integrity="sha512-L0ha0OXavK/8okipN9F8BtP84dg9DUhPERbBXzwI6dgTA55d2+yweo3pn5CSFYs45/r8md2+xvUPtTdvTNRfjA==" data-cf-beacon='{"version":"2024.11.0","token":"b53a5d63ad8140828e9db1c2533fb63f","r":1,"spa":2}' crossorigin="anonymous"></script>
 <script>/* Chat opens only when clicked: turn off BotPenguin's own auto-open before its settings are read. */
-(function(){var d;try{Object.defineProperty(window,"BotPenguinData",{configurable:true,get:function(){return d;},set:function(v){d=v;var t=v&&v.configuration&&v.configuration.triggerSettings;if(t){t.disableAutoTriggerOnDesktop=true;t.disableAutoTriggerOnMobile=true;t.openWhenUserClose="never";}}});}catch(e){}})();</script>
+(function(){var d;try{Object.defineProperty(window,"BotPenguinData",{configurable:true,get:function(){return d;},set:function(v){d=v;var t=v&&v.configuration&&v.configuration.triggerSettings;if(t){t.disableAutoTriggerOnDesktop=true;t.disableAutoTriggerOnMobile=true;t.openWhenUserClose="never";}}});}catch(e){}})();
+/* While the cookie choices show, keep the chat button above them. */
+(function(){var seen=null,root=document.documentElement;
+function place(){var b=document.querySelector(".ac-banner"),up=20;if(b&&!b.hidden){up=Math.round(window.innerHeight-b.getBoundingClientRect().top)+10;}root.style.setProperty("--chat-up",up+"px");
+if(b&&b!==seen){seen=b;new MutationObserver(place).observe(b,{attributes:true});wait.disconnect();}}
+var wait=new MutationObserver(place);wait.observe(document.body,{childList:true});window.addEventListener("resize",place);window.addEventListener("load",place);place();})();</script>
+<style>#botpenguin-launcher-12{bottom:var(--chat-up,20px)!important}</style>
 <script id="messenger-widget-b" src="https://cdn.botpenguin.com/website-bot.js" defer>6adc897adf9f080bb5e92845,6adc4ab34f6b4addca66eb90</script></body>
 </html>
