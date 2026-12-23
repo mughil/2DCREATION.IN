@@ -14,3 +14,5 @@
 .example-note .example-label{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-strong)}
 .example-note p{margin:8px 0;color:var(--ink);line-height:1.65}
 .example-note strong{color:var(--ink)}
+/* Keep the mobile chat launcher clear of service-page content. */
+@media (max-width:480px){body #botpenguin-launcher-12{top:8px!important;right:96px!important;bottom:auto!important}}
