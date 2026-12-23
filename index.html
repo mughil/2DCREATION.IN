@@ -371,7 +371,7 @@
       <form class="qform" id="quote" novalidate aria-labelledby="quote-title"
             toolname="requestApparelSourcingQuote"
             tooldescription="Submit an apparel sourcing quote request to 2D Creation for product development, sampling, production, quality, or shipping support."
-            action="https://script.google.com/macros/s/AKfycby_5B59c0cJZn0g3opmVJ1sa8f2xeM_sFjeQC2srD8EKaC90yNcctBedxwNf43negLBqg/exec"
+            action="https://script.google.com/macros/s/AKfycbx0Mo8QjMmIBc1DL6fC9VjJgu6RPal1sNZHi0uoiXcowWcJHU2u1JqaLAQVGdgI9soyJw/exec"
             method="POST" enctype="multipart/form-data">
         <!-- Enquiries are sent to the verified Google Apps Script deployment. -->
         <p class="lbl">Quick enquiry</p>
@@ -714,7 +714,7 @@
       encodeURIComponent("Apparel Sourcing Enquiry") + "&body=" +
       encodeURIComponent(details.join("\n"));
   });
-  var QUOTE_ENDPOINT = "https://script.google.com/macros/s/AKfycby_5B59c0cJZn0g3opmVJ1sa8f2xeM_sFjeQC2srD8EKaC90yNcctBedxwNf43negLBqg/exec";
+  var QUOTE_ENDPOINT = "https://script.google.com/macros/s/AKfycbx0Mo8QjMmIBc1DL6fC9VjJgu6RPal1sNZHi0uoiXcowWcJHU2u1JqaLAQVGdgI9soyJw/exec";
   var pendingRequestId = null;
   form.addEventListener("input", function(){ if(!sendBtn.disabled) pendingRequestId = null; });
   /* Validate, then submit to the enquiry backend. */
