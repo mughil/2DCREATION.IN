@@ -534,3 +534,9 @@ label.f.err input,label.f.err textarea{border-color:#B4402A;box-shadow:0 0 0 3px
 .legal-dialog details p{margin:0;padding:0 0 17px}
 body.dialog-open{overflow:hidden}
 @media(max-width:620px){.legal-dialog-inner{padding:24px 21px 32px}.legal-dialog h2{font-size:32px}.legal-dialog h3{margin-top:25px}.legal-dialog .dialog-close{width:42px;height:42px}}
+
+/* Stable, user-controlled service list */
+.svc-help{margin:24px 0 0;padding-inline:max(24px,calc((100vw - 1180px)/2));color:#fff;font-size:14px}
+.svc-view{margin-top:16px;overflow-x:auto;overflow-y:hidden;-webkit-mask-image:none;mask-image:none}
+.svc-track{animation:none;transform:none;will-change:auto}
+.svc-sequence[aria-hidden="true"]{display:none}
