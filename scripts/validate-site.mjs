@@ -50,7 +50,8 @@ const expectedPages = [
   "terms.html",
   "thank-you.html",
   "tshirt-casualwear-sourcing.html",
-  "womenswear-kidswear-sourcing.html"
+  "womenswear-kidswear-sourcing.html",
+  "sourcing-insights.html"
 ];
 
 for (const page of expectedPages) {
