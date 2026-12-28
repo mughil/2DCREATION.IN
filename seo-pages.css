@@ -16,3 +16,23 @@
 .example-note strong{color:var(--ink)}
 /* Keep the mobile chat launcher clear of service-page content. */
 @media (max-width:480px){body #botpenguin-launcher-12{top:8px!important;right:96px!important;bottom:auto!important}}
+
+/* Contextual in-body links and unstyled buyer checklists */
+.section:not(.dark) .section-head a,
+.section:not(.dark) .split-copy a,
+.section:not(.dark) .data-table a,
+.section:not(.dark) .check-list a,
+.section:not(.dark) .checklist a,
+.section:not(.dark) .steps a,
+.section:not(.dark) .faq-list a,
+.section:not(.dark) .card a,
+.article-meta a{color:var(--olive-600);text-decoration:underline;text-underline-offset:3px}
+.check-list{display:grid;gap:12px;margin-top:8px}
+.check-list li{position:relative;padding:14px 18px 14px 48px;border:1px solid var(--line);border-radius:14px;background:#fff;color:var(--muted);font-size:15px}
+.check-list li::before{content:"✓";position:absolute;left:16px;top:14px;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--olive-600);color:#fff;font-size:12px}
+.article-meta{margin:0 0 28px;color:var(--muted);font-size:14px}
+.toc{display:grid;gap:10px;margin:0 0 8px}
+.toc a{display:block;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--olive-900);font-weight:600}
+.toc a:hover{border-color:var(--orange)}
+.steps + .buyer-note,.checklist + .buyer-note,.check-list + .buyer-note{margin-top:28px}
+.section[id],.page-hero{scroll-margin-top:96px}

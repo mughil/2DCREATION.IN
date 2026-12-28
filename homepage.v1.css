@@ -201,6 +201,7 @@ ol,ul{margin:0;padding:0;list-style:none}
 .badge b{font-size:20px;font-weight:900;letter-spacing:-.03em;color:var(--orange)}
 .about h2{color:var(--ink);font-size:clamp(31px,3.35vw,45px);text-wrap:balance;letter-spacing:-.032em}
 .about-lead{margin-top:26px;font-family:var(--display);font-weight:700;font-size:19px;line-height:1.5;color:var(--olive-600);letter-spacing:-.01em}
+.about-lead a,.about-body a,.sec-lead a,.answer-head a{color:var(--olive-700);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .about-body{margin-top:18px;font-size:15px;color:var(--muted);max-width:520px}
 .features{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:0 34px}
 .features div{display:flex;align-items:center;gap:12px;padding:19px 0;border-top:1px solid var(--line);
@@ -267,7 +268,7 @@ ol,ul{margin:0;padding:0;list-style:none}
 .certs{background:var(--cream)}
 .certs h2{color:var(--ink)}
 .cert-proof{max-width:760px;margin:24px 0 0;color:var(--ink-2);font-size:15px;line-height:1.75}
-.cert-proof a{color:var(--olive-700);font-weight:800;text-decoration-thickness:1px;text-underline-offset:4px}
+.cert-proof a{color:var(--olive-700);font-weight:800;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 .cert-marquee{margin-top:50px;overflow:hidden;position:relative;width:100%;padding:26px 0;outline:none;
   -webkit-mask-image:none;mask-image:none}
 .cert-track{display:flex;align-items:center;gap:0;width:max-content;animation:certLine 26s linear infinite;will-change:transform}
@@ -296,6 +297,7 @@ ol,ul{margin:0;padding:0;list-style:none}
 .cap-head{display:grid;grid-template-columns:1.08fr .92fr;gap:64px;align-items:end}
 .cap-head h2{font-size:clamp(38px,5.2vw,68px);max-width:700px;text-wrap:balance}
 .cap-intro{font-size:16px;line-height:1.75;color:rgba(255,255,255,.72);max-width:520px;padding-bottom:7px}
+.cap-intro a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .apparel-carousel{margin-top:54px;outline:none}
 .apparel-stage{position:relative;height:520px;perspective:1500px;overflow:hidden;touch-action:pan-y;user-select:none}
 .apparel-slide{position:absolute;top:0;left:50%;width:clamp(275px,32vw,410px);aspect-ratio:4/5;margin:0;
